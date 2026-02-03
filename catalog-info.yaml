@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: backstage-ci-training
+  description: Training repo for Backstage CI/CD integration
+  annotations:
+    backstage.io/source-location: url:https://github.com/vvv-web/backstage-ci-training
+spec:
+  type: service
+  lifecycle: experimental
+  owner: guests
