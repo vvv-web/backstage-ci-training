@@ -4,6 +4,7 @@ metadata:
   name: backstage-ci-training
   description: Training repo for Backstage CI/CD integration
   annotations:
+    github.com/project-slug: vvv-web/backstage-ci-training
     backstage.io/source-location: url:https://github.com/vvv-web/backstage-ci-training
 spec:
   type: service
